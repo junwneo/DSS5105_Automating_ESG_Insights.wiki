@@ -2,7 +2,7 @@
 
 ## Documentation on project progress. 
 
-Team: Jonah Goh Yu An, Neo Jun Wei, Patel Heenal, Wang Shiyi, Wang Wanting, Wang Xin, Wong Siew Koon, Zhou Yiwen
+Team: Jonah Goh Yu An (A0182741E), Neo Jun Wei (A0297703W), Patel Heenal (A0297706N), Wang Shiyi (A0297468E), Wang Wanting (A0196802Y), Wang Xin (A0297274N), Wong Siew Koon (A0298736H), Zhou Yiwen (A0297337N)
 
 ---
 
